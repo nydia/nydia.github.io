@@ -32,6 +32,6 @@
     "hexo-renderer-stylus": "^2.1.0",
     "hexo-server": "^3.0.0",
     "hexo-theme-next": "^8.29.1",
-    "luxon": "^3.4.4"
+    "luxon": "^3.7.2"
   }
 }
