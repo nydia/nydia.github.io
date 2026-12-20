@@ -14,7 +14,7 @@
   "dependencies": {
     "acorn": "^8.14.1",
     "eslint": "^9.25.0",
-    "hexo": "^6.3.0",
+    "hexo": "^8.1.2",
     "hexo-asset-image": "github:7ym0n/hexo-asset-image",
     "hexo-browsersync": "^0.3.0",
     "hexo-deployer-git": "^4.0.0",
