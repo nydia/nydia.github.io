@@ -21,6 +21,13 @@ sidebar:
   position: left
   display: post
 
+# 左侧目录（TOC）：只抓主章节，去掉自动编号，避免层级混乱
+toc:
+  enable: true
+  number: false
+  expand_all: true
+  max_depth: 3
+
 avatar:
   url: https://gitee.com/nydia/images/raw/dev/imgbed/0ehb5tnq3k2.jpg
   rounded: true
