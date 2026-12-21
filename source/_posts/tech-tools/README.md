@@ -5,10 +5,8 @@ tags: [技术工具]
 categories: 技术工具
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/blog-cover.jpg
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/blog-cover.jpg
+description: README - 技术笔记与整理。
 ---
-
-
-
 # 技术工具
 
 1. [身份证生成器](http://sfz.uzuzuz.com/)

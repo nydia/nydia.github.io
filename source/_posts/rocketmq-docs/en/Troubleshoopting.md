@@ -5,10 +5,8 @@ tags: [RocketMQ Operation FAQ]
 categories: RocketMQ
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
+description: Troubleshoopting - 技术笔记与整理。
 ---
-
-
-
 # Operation FAQ
 
 ## 1 RocketMQ's mqadmin command error.

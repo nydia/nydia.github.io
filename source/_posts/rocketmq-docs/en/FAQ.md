@@ -5,10 +5,8 @@ tags: [Frequently Asked Questions]
 categories: RocketMQ
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
+description: FAQ - 技术笔记与整理。
 ---
-
-
-
 # Frequently Asked Questions
 
 The following questions are frequently asked with regard to the RocketMQ project in general.

@@ -5,11 +5,8 @@ tags: [博客目录]
 categories: 博客目录
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/blog-cover.jpg
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/blog-cover.jpg
+description: index - 技术笔记与整理。
 ---
-
-
-
-
 ## RocketMQ
 - [rocketmq中文文档](../rocketmq-docs/cn/README.md)
 

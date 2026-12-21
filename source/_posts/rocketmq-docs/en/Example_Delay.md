@@ -5,10 +5,8 @@ tags: [Schedule example]
 categories: RocketMQ
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
+description: Example_Delay - 技术笔记与整理。
 ---
-
-
-
 # Schedule example
 
 ### 1 Start consumer to wait for incoming subscribed messages 

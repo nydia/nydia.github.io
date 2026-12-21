@@ -5,10 +5,8 @@ tags: [Transaction Message Example]
 categories: RocketMQ
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
+description: Example_Transaction - 技术笔记与整理。
 ---
-
-
-
 # Transaction Message Example 
 
 ## 1 Transaction message status 

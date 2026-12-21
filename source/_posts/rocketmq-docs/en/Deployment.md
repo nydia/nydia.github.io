@@ -5,10 +5,8 @@ tags: [Deployment Architectures and Setup Steps]
 categories: RocketMQ
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
+description: Deployment - 技术笔记与整理。
 ---
-
-
-
 # Deployment Architectures and Setup Steps
 
 ## Cluster Setup

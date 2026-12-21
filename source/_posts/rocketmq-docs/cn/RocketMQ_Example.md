@@ -5,10 +5,8 @@ tags: [样例]
 categories: RocketMQ
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
+description: RocketMQ_Example - 技术笔记与整理。
 ---
-
-
-
 # 样例
 
 -----

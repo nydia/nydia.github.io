@@ -5,10 +5,8 @@ tags: [Message Queries]
 categories: RocketMQ
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
+description: Design_Query - 技术笔记与整理。
 ---
-
-
-
 # Message Queries
 
 RocketMQ supports message queries by two dimensions, which are "Query Message by Message Id" and "Query Message by Message Key".

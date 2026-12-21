@@ -5,12 +5,8 @@ tags: [Client Configuration]
 categories: RocketMQ
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
+description: Configuration_Client - 技术笔记与整理。
 ---
-
-
-
-
-
 ## Client Configuration
 
   Relative to RocketMQ's Broker cluster, producers and consumers are client. In this section, it mainly describes the common behavior configuration of producers and consumers.

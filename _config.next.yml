@@ -1,0 +1,53 @@
+# NexT 主题配置（架构 C 单仓库）
+# 官方配置参考：https://theme-next.js.org/docs/theme-settings/
+
+# Schemes: Muse | Mist | Pisces | Gemini
+scheme: Mist
+
+darkmode: true
+
+# 首页做成目录门户页：不显示顶部导航，让 slogan 以黑底框居中显示在内容区
+# （Archives/Tags/Categories 可通过页脚或左侧分类目录访问）
+# menu:
+#   home: / || fa fa-home
+#   archives: /archives/ || fa fa-archive
+#   tags: /tags/ || fa fa-tags
+#   categories: /categories/ || fa fa-th
+#
+# menu_settings:
+#   icons: true
+
+sidebar:
+  position: left
+  display: post
+
+avatar:
+  url: https://gitee.com/nydia/images/raw/dev/imgbed/0ehb5tnq3k2.jpg
+  rounded: true
+  rotated: false
+
+site_state: true
+
+social:
+  GitHub: https://github.com/nydia || fab fa-github
+
+# 首页摘要：使用 front-matter 的 description 字段
+excerpt_description: true
+read_more_btn: true
+
+post_meta:
+  item_text: true
+  created_at: true
+  updated_at:
+    enable: true
+    another_day: true
+  categories: true
+
+# 代码高亮
+highlight_theme: normal
+
+# 页脚
+footer:
+  since: 2022
+  powered: true
+  theme: true

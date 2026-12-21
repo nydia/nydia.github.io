@@ -5,10 +5,8 @@ tags: [Dledger快速搭建]
 categories: RocketMQ
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
+description: quick_start - 技术笔记与整理。
 ---
-
-
-
 # Dledger快速搭建
 
 ---

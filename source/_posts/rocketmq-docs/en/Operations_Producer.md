@@ -5,10 +5,8 @@ tags: [RocketMQ Producer]
 categories: RocketMQ
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
+description: Operations_Producer - 技术笔记与整理。
 ---
-
-
-
 ### Producer
 
 ----

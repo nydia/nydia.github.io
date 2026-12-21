@@ -5,10 +5,8 @@ tags: [Features]
 categories: RocketMQ
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
+description: Feature - 技术笔记与整理。
 ---
-
-
-
 # Features
 
 ## 1 Subscribe and Publish

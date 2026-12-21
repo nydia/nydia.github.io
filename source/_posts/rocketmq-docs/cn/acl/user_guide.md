@@ -5,8 +5,8 @@ tags: [RocketMQ权限控制]
 categories: RocketMQ
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
+description: user_guide - 技术笔记与整理。
 ---
-
 # 权限控制
 
 ----

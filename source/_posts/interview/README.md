@@ -5,10 +5,8 @@ tags: [面试题]
 categories: 面试
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/blog-cover.jpg
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/blog-cover.jpg
+description: README - 技术笔记与整理。
 ---
-
-
-
 ## 	题库
 
 -  [JVM虚拟机面试题](https://cloud.tencent.com/developer/article/1812085)

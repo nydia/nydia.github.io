@@ -5,10 +5,8 @@ tags: [Basic Sample]
 categories: RocketMQ
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
+description: Example_Simple - 技术笔记与整理。
 ---
-
-
-
 # Basic Sample 
 
 ------

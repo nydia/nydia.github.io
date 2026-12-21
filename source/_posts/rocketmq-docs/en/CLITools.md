@@ -5,10 +5,8 @@ tags: [nstructions on the use of mqadmin]
 categories: RocketMQ
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
+description: CLITools - 技术笔记与整理。
 ---
-
-
-
 # Instructions on the use of mqadmin Management tools
 
 Before introducing the mqadmin management tool, the following points need to be declared:

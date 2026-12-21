@@ -5,10 +5,8 @@ tags: [Example for Ordered Messages]
 categories: RocketMQ
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
+description: Example_Orderly - 技术笔记与整理。
 ---
-
-
-
 # Example for Ordered Messages
 
 RocketMQ provides ordered messages using FIFO order. All related messages need to be sent into the same message queue in an orderly manner.

@@ -5,10 +5,8 @@ tags: [The system configuration]
 categories: RocketMQ
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
+description: Configuration_System - 技术笔记与整理。
 ---
-
-
-
 # The system configuration
 
 This section focuses on the configuration of the system (JVM/OS)

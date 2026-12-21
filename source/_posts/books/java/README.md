@@ -5,10 +5,8 @@ tags: [书单]
 categories: Java书单
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/book1.jpeg
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/book1.jpeg
+description: README - 技术笔记与整理。
 ---
-
-
-
 # JavaBooks
 
 - 推荐书单

@@ -5,10 +5,8 @@ tags: [架构师书单]
 categories: 书单
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/book1.jpeg
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/book1.jpeg
+description: README - 技术笔记与整理。
 ---
-
-
-
 # 架构师书单
 
 **第一步重要的 linux编程艺术 、 unix编程艺术**

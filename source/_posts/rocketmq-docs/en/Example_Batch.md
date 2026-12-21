@@ -5,10 +5,8 @@ tags: [Batch Message Sample]
 categories: RocketMQ
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
+description: Example_Batch - 技术笔记与整理。
 ---
-
-
-
 # Batch Message Sample
 
 ------

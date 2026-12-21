@@ -5,10 +5,8 @@ tags: [Basic Concept]
 categories: RocketMQ
 cover: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
 top_img: https://gitee.com/nydia/images/raw/dev/imgbed/rocketmq-index.png
+description: Concept - 技术笔记与整理。
 ---
-
-
-
 # Basic Concept                                
 
 ## 1 Message Model
